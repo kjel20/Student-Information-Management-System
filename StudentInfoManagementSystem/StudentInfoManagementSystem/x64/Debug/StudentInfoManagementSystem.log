@@ -1,0 +1,3 @@
+﻿  StudentInfoManagementSystem.cpp
+C:\Users\lizar\Desktop\Semester 2\StudentInfoManagementSystem\StudentInfoManagementSystem\StudentInfoManagementSystem.cpp(110,13): warning C4566: character represented by universal-character-name '\u2713' cannot be represented in the current code page (1252)
+  StudentInfoManagementSystem.vcxproj -> C:\Users\lizar\Desktop\Semester 2\StudentInfoManagementSystem\x64\Debug\StudentInfoManagementSystem.exe
